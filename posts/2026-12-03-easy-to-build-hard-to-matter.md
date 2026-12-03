@@ -22,7 +22,7 @@ This is the promise of AI. More people can build. Ideas get tested faster. Fewer
 
 The same AI tools that make building easy also raise the bar for what is impactful to users.
 
-A product creates value when it is better than the next best alternative. Great businesses are typically built when that difference is very high: 10x better. Before AI, you could build a software product that automated a manual process performed by an expert, and then offer that automated process to the expert's customers as an alternative. The automated process was cheaper, faster, and often more accurate. For certain use cases, it was much better than the alternative. And you could build a business off that difference.
+A product creates value when it is better than the next best alternative. Great businesses are typically built where that difference is very high: 10x better. Before AI, you could build a software product that automated a manual process performed by an expert, and then offer that automated process to the expert's customers as an alternative. The automated process was cheaper, faster, and often more accurate. For certain use cases, it was much better than the alternative. And you could build a business off that difference.
 
 Today the next best alternative is often a general-purpose AI tool like Claude. Or something that a person could quickly build with Claude. That is a much higher bar to clear.
 
