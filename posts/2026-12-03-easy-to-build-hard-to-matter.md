@@ -12,7 +12,7 @@ It has never been easier to build. But it has never been harder to build somethi
 
 A few years ago, if you had an idea for a product, you needed specialists. Software meant an engineer, often more than one. A brand meant a designer. A first version of a product or platform took months. Before you could show anyone a working version of what you had in mind, you had to raise money or find a co-founder with the skills you lacked.
 
-That is no longer the case. AI tools let a normal person do work that used to take a team in a fraction of the time. Anyone can download Claude Code and build a working website, app, or platform in a few hours. You can produce a brand, a pitch deck, a financial model, a marketing plan, or a research report in an afternoon. People with no technical background do this every day.
+That is no longer the case. AI tools let a person build things in a day that used to take a team weeks and months. Anyone can download Claude Code and build a working website, app, or platform in a few hours. You can produce a brand, a pitch deck, a financial model, a marketing plan, or a research report in an afternoon. People with no technical background do this every day.
 
 You still need specialists. But you need them much later than you used to: after you have tested the idea, found users, and learned what the product should be.
 
